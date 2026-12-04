@@ -19,6 +19,7 @@ I work on self-supervised vision for medical imaging, perception and learning fo
 
 - **Vision:** self-supervised learning for surgical video and medical imaging; NeRFs and 3D Gaussian splatting.
 - **Robotics:** vision-language-action policies, robot perception and manipulation.
+- **Physical AI and world models:** latent dynamics for simulated cloth, world models for robotics.
 - **Quantum & scientific computing:** quantum algorithms, error correction, hardware co-design and machine learning for science.
 
 ## Selected work
@@ -28,6 +29,7 @@ I work on self-supervised vision for medical imaging, perception and learning fo
 | ISBI 2026 paper | Self-supervised Transformers for surgical phase recognition. |
 | [Gemma-GR00T](https://github.com/Ryukijano/Gemma-Grook) | A vision-language-action policy using SigLIP, Gemma 3 and ScaleDP. |
 | Bradford Quantum Hackathon 2025 — winner | A quantum-classical hybrid system for genomic sequence prediction. |
+| [WarpPhysics](https://github.com/Ryukijano/warpphysics-a100-ops) | Latent dynamics models for simulated cloth, with open results tables, rollout GIFs and audits of what did and did not hold up. |
 | City of London Mayor Quantum Hackathon — finalist | Applications of IBM quantum computing. |
 
 ## Sticker drawer
